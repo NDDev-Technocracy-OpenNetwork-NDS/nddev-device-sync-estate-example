@@ -13,12 +13,12 @@ permissions: {}
 
 jobs:
   check:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@ea3848324ef742e989c85e48594fe49f6bc3adfb # v0.6.197
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@7c5636f1c9f4a4b1436468a26df7c626e2a93d75 # v0.6.209
     permissions:
       contents: read
     with:
       submodules: 'true'
-      rust-version: 1.100.0
+      rust-version: 1.100.1
       python-version: 3.15.2
       uv-version: 0.13.10
       rust-components: clippy,rustfmt
